@@ -1,3 +1,3 @@
 @echo off
-cd /d "C:\Users\raych\Documents\Default Project\NovelOS"
-"C:\Users\raych\Documents\Default Project\NovelOS\.venv\Scripts\python.exe" -m novel_os mcp
+cd /d "E:\##projects\DefaultProject\NovelOS"
+"E:\##projects\DefaultProject\NovelOS\.venv\Scripts\python.exe" -m novel_os mcp
